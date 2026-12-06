@@ -115,7 +115,25 @@
   .feature ul{list-style:none;margin-top:8px;}.feature ul li{padding:8px 0 8px 22px;position:relative;font-size:17px;color:rgba(245,243,238,.86);}
   .feature ul li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;background:var(--orange);border-radius:50%;}
 
+  /* DECEMBER WARM-UP */
+  .warm{max-width:760px;margin:0 auto;}
+  .warm .prose p{text-align:left;}
+  .warm-label{text-transform:uppercase;letter-spacing:.2em;font-size:13px;font-weight:600;color:var(--orange);margin-top:40px;text-align:left;}
+  .warm-list{list-style:none;margin-top:12px;text-align:left;}
+  .warm-list li{padding:10px 0 10px 32px;position:relative;font-size:18px;color:var(--ink);border-bottom:1px solid var(--line);line-height:1.5;}
+  .warm-list li:before{content:"\2713";position:absolute;left:0;top:10px;color:var(--orange);font-weight:700;}
+  .warm-close{font-family:'Playfair Display',serif;font-style:italic;font-size:26px;color:var(--ink);margin-top:40px;}
+  .early{margin-top:14px;font-size:17px;color:var(--orange-light);font-style:italic;}
+  .early strong{font-style:normal;letter-spacing:.06em;}
+  .offer-early{margin-top:26px;border:1px dashed rgba(207,125,58,.7);padding:16px 20px;font-size:16px;line-height:1.55;color:rgba(255,255,255,.9);}
+  .offer-early strong{color:var(--orange-light);}
+  .ibox.span2{grid-column:1 / -1;}
+  @media(max-width:760px){.ibox.span2{grid-column:auto;}}
+
   /* SOCIAL */
+  .cs-video{max-width:360px;margin:36px auto 0;border-top:4px solid #c06a2c;box-shadow:0 24px 60px rgba(0,0,0,.25);background:#000;}
+  .cs-video video{display:block;width:100%;aspect-ratio:9/16;height:auto;background:#000;}
+
   .social-cards{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:42px;}
   .social-card{border-top:2px solid var(--orange);padding:26px 28px;font-style:italic;color:var(--ink-soft);font-size:18px;line-height:1.6;background:#fff;}
   .social-card .who{display:block;margin-top:16px;font-style:normal;color:var(--orange);font-family:'Playfair Display',serif;}
@@ -201,13 +219,14 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="eyebrow">Introducing The Embodied Method</div>
+  <div class="eyebrow">Founding doors are open</div>
   <h1>Finally. A program built around your <em>real life</em>, not an ideal one.</h1>
   <p class="sub">A monthly membership for women who want to lose fat, build strength, and understand their body well enough to keep the results.</p>
-  <div class="price">Join as a Founding Member, <strong>$197 USD/month</strong></div>
-  <div class="meta">Doors open November 30 · Close January 1 · 20 spots only</div>
+  <div class="price">Join as a Founding Member, <strong>$197 USD/month</strong>, locked in for life.</div>
+  <div class="early">Join before December 21 and your first month is 50% off with code <strong>WARMUP50</strong>.</div>
+  <div class="meta">Doors open December 7 · Close January 1 · 20 spots only</div>
   <a href="#offer" class="btn solid">Become a Founding Member</a>
-  <div class="scroll">Scroll down to see everything that's included.</div>
+  <div class="scroll">Your membership starts the day you join. Scroll down to see everything that's included.</div>
 </section>
 
 <!-- CREDENTIALS BAND -->
@@ -289,10 +308,40 @@
     <div class="ibox"><div class="name">2 group coaching calls per month</div><div class="detail">Two 60-minute calls of live coaching and hot seats, focused on whatever the group needs most, whether that's training, nutrition, or mindset. Replays posted within 24 hours, always.</div></div>
     <div class="ibox"><div class="name">Private Skool community</div><div class="detail">An active, moderated community where you can ask questions, share wins, and connect with other members. Meghan checks in and responds daily. This is not a Facebook group that goes quiet after Week 1.</div></div>
     <div class="ibox dark"><div class="name">Personalised onboarding</div><div class="detail">An intake form, track placement, a welcome video, and a 3-part email sequence to orient you from the moment you join. You're placed in the right program for you.</div></div>
-    <div class="ibox dark"><div class="name">Founding member bonus</div><div class="detail">A complimentary 1:1 call with Meghan, available to founding members only. Use it to personalise your nutrition approach, troubleshoot your training, or ask anything.</div></div>
+    <div class="ibox"><div class="name">The December warm-up</div><div class="detail">Join in December and your membership starts the day you join. You get your onboarding, your track, the Nutrition Foundations Guide right away, an optional 3-day-a-week at-home program to keep you moving through the holidays, a holiday resource, a December group call, and me in the community every day for support and accountability.</div></div>
+    <div class="ibox dark span2"><div class="name">Founding member bonus</div><div class="detail">A complimentary 1:1 call with Meghan, for founding members only. Book it whenever suits you, and use it to personalise your nutrition approach, plan around the holidays, troubleshoot your training, or ask anything.</div></div>
   </div>
   <div class="center" style="margin-top:48px;"><a href="#offer" class="btn solid">Become a Founding Member</a></div>
 </div></section>
+
+<!-- DECEMBER WARM-UP -->
+<section class="sec center" id="december"><div class="wrap"><div class="warm">
+  <span class="eyebrow kick">Join in December</span>
+  <h2 class="lead">Don't wait for January. Start it <span style="color:var(--orange);font-style:italic;">ready</span>.</h2>
+  <div class="prose" style="margin-top:30px;">
+    <p class="first">A fresh start in January is real motivation. I'm not here to talk you out of it.</p>
+    <p>But most women start January from zero. From punishment. From a plan built for a perfect week that never comes.</p>
+    <p>So The Embodied Method starts in December. Your membership starts the day you join, and December is your warm-up month: time to settle in, get set up, and move through the holidays with a plan instead of a reset.</p>
+  </div>
+  <div class="warm-label">What you get in December</div>
+  <ul class="warm-list">
+    <li>Onboarding and your track, Foundation or Build, placed from your intake</li>
+    <li>Your Nutrition Foundations Guide, right away</li>
+    <li>Your founding 1:1 call with me, booked whenever suits you</li>
+    <li>An optional 3-day-a-week at-home program for the holidays</li>
+    <li>A holiday resource</li>
+    <li>A December group call</li>
+    <li>Me in the community every day, for support and accountability</li>
+  </ul>
+  <div class="warm-label">Then the program begins</div>
+  <div style="margin-top:6px;text-align:left;">
+    <div class="exp-row"><div class="wk">Jan 4</div><p>Week of January 4: your first training block drops in TrainHeroic.</p></div>
+    <div class="exp-row"><div class="wk">Jan 11</div><p>Our first group call, and you meet your accountability partner.</p></div>
+    <div class="exp-row"><div class="wk">Monthly</div><p>Every month after: a new training block, two live calls, a nutrition resource every two weeks, a weekly mindset note, and me in the community daily.</p></div>
+  </div>
+  <div class="warm-close">Join in December. Start January ready.</div>
+  <a href="#offer" class="btn solid" style="margin-top:28px;">Become a Founding Member</a>
+</div></div></section>
 
 <!-- EXPERIENCE -->
 <section class="sec"><div class="wrap">
@@ -332,9 +381,9 @@
 <!-- SOCIAL PROOF -->
 <section class="sec"><div class="wrap">
   <div class="center" style="margin-bottom:8px;"><span class="eyebrow kick">What Clients Say</span><h2 class="lead">Real women. Real results.</h2><p style="max-width:620px;margin:16px auto 0;color:var(--ink-soft);font-size:18px;line-height:1.6;">As a founding member, you'll be among the first,<br>and your story will help the next woman say yes.</p></div>
-  <!-- Replace the placeholder quotes below with real member testimonials as they come in. -->
+  <div class="cs-video"><video controls playsinline preload="none" poster="client-stories-poster.jpg"><source src="client-stories.mp4" type="video/mp4">Your browser can't play this video.</video></div>
   <div class="social-cards">
-    <div class="social-card">"I started training with Meghan because I wanted to learn how to navigate the gym and build muscle. She showed me proper technique, progressive overload, and a program that keeps me focused on my own time. She's knowledgeable, non-judgemental, and supportive. As a woman in my 40s, I've never been stronger."<span class="who">S. Clarke</span></div>
+    <div class="social-card">"I started training with Meghan because I wanted to learn how to navigate the gym and build muscle. She showed me proper technique, progressive overload, and a program that keeps me focused on my own time. She's knowledgeable, non-judgemental, and supportive. As a woman in my 40s, I've never been stronger."<span class="who">Stephanie Clarke</span></div>
     <div class="social-card">"I've tried a lot of diet and nutrition apps, but none as helpful as working one-on-one with Meghan. She helped me set boundaries around food that I never had before. I feel like I have food freedom now, and I don't feel so rigid or extreme in my thinking."<span class="who">Andy</span></div>
   </div>
   <div class="center" style="margin-top:42px;"><a href="testimonials.html" class="btn dark">Read More Client Stories</a></div>
@@ -345,18 +394,20 @@
   <span class="eyebrow kick">Founding Member Offer</span><h2 class="lead">Lock in your place, and your price.</h2>
   <div class="offer-card">
     <div class="offer-price">$197<span> USD / month</span></div>
-    <div class="offer-sub">Locked in for life · Price increases after founding cohort</div>
+    <div class="offer-sub">Locked in for life · Price increases after the founding cohort</div>
+    <div class="offer-early">Join before December 21 and your first month is 50% off. Use code <strong>WARMUP50</strong> at checkout: your first month is <strong>$98.50 USD</strong>, then $197 USD/month, locked in for life.</div>
     <ul class="offer-list">
-      <li>The full Embodied Method membership: training, nutrition, mindset, calls, and community</li>
-      <li>$197 USD/month rate locked in for life, never increases, no matter what the program costs in future</li>
-      <li>A complimentary 1:1 call with Meghan (founding members only), use it however you need it most</li>
+      <li>The full Embodied Method membership: training, nutrition, mindset, calls and community</li>
+      <li>$197 USD/month, locked in for life, no matter what the program costs in future</li>
+      <li>The December warm-up: an optional at-home program, a holiday resource and a December group call</li>
+      <li>A complimentary 1:1 call with Meghan (founding members only), booked whenever suits you</li>
       <li>First access to everything built for the program before public launch</li>
-      <li>Your voice in shaping the program, founding members help inform what gets built next</li>
+      <li>Your voice in shaping the program: founding members help inform what gets built next</li>
     </ul>
     <!-- Replace href with your checkout link before publishing -->
     <a href="https://buy.stripe.com/9B6aEWcbp12Z4vb94a2Nq07" onclick="return openCheckout('https://buy.stripe.com/9B6aEWcbp12Z4vb94a2Nq07')" class="btn solid">Yes, I'm In. Join as a Founding Member</a>
     <div class="offer-terms" style="margin-top:14px;font-size:16px;font-style:italic;color:rgba(255,255,255,.85);">By joining, you agree to the <a href="membership-terms.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Membership Terms</a>.</div>
-    <div class="offer-spots">20 founding member spots.<br>Doors open November 30 and close January 1.</div>
+    <div class="offer-spots">20 founding member spots.<br>Doors open December 7 and close January 1.</div>
     <div class="offer-fine">Cancel anytime. No lock-in period. Questions? Email meghanelaynecoaching@gmail.com</div>
   </div>
 </div></section>
@@ -371,11 +422,13 @@
     <details><summary>Do I need a full gym, or can I train at home?</summary><p>You can do either. The Foundation Track is primarily dumbbell and machine-based, so many sessions can be done with just dumbbells, and it's the best fit if you're training at home. The Build Track is designed around a full gym. Home gym modifications aren't included automatically, but if you need one, just ask in Skool or message Meghan in TrainHeroic and she'll give you an option that works with your equipment.</p></details>
     <details><summary>What app do I use for training?</summary><p>Training is delivered through TrainHeroic, a dedicated strength coaching app. You'll need to download it (free) and you'll receive instructions to join your track during onboarding. It's straightforward to use and has a great logging feature that lets you track weights and leave notes on sessions.</p></details>
     <details><summary>Where does the community and content live?</summary><p>Everything outside of training lives in Skool, your home base for the community, nutrition and mindset content, call replays, and the program calendar. It's accessible on desktop and via the Skool app. TrainHeroic handles training. Two apps total, that's it.</p></details>
-    <details><summary>I've tried group programs before and felt lost. How is this different?</summary><p>The onboarding experience is designed specifically to prevent that. You complete an intake form, you're placed in the right training track, and you receive a welcome video, a 3-part email sequence, and a personalised welcome message in the community, all in your first week. As a founding member, you also receive a complimentary 1:1 call with Meghan to personalise your approach from the start. The group is intentionally kept to 20 members so it never becomes anonymous.</p></details>
+    <details><summary>I've tried group programs before and felt lost. How is this different?</summary><p>The onboarding experience is designed specifically to prevent that. You complete an intake form, you're placed in the right training track, and you receive a welcome video, a 3-part email sequence, and a personalised welcome message in the community, all in your first week, even in December. As a founding member, you also receive a complimentary 1:1 call with Meghan to personalise your approach from the start. The group is intentionally kept to 20 members so it never becomes anonymous.</p></details>
     <details><summary>I can't always make the live calls. Does that matter?</summary><p>Not at all. Both calls are recorded and replays are posted in Skool within 24 hours. Many members watch the replays more than they attend live, and the value is the same either way. The only thing you miss by not attending live is the real-time Q&amp;A, but questions posted in the community after the fact always get answered.</p></details>
     <details><summary>How is the nutrition guidance structured? Do I have to track macros?</summary><p>No. The nutrition framework is evidence-based but flexible, designed around understanding and habit-building rather than rigid tracking. You'll receive a comprehensive Nutrition Foundations Guide from day one, biweekly nutrition resources, and coaching on calls that addresses your specific situation. Whether you want to track or not, there's a practical approach that works for you. Tracking is presented as a tool, not a requirement.</p></details>
     <details><summary>I have a complicated relationship with food. Is this a safe space for that?</summary><p>The Embodied Method is not a clinical program and is not a replacement for professional support if you're dealing with disordered eating or an eating disorder. If that applies to you, please speak with a qualified professional first. For women who have had difficult relationships with food in the past and are looking for a healthy, evidence-based approach that doesn't promote restriction or food fear, yes, this is specifically designed to move away from that.</p></details>
-    <details><summary>What does the founding member price mean exactly?</summary><p>The founding member rate of $197 USD/month is locked in permanently. As long as you remain a member, you will never pay more than this, regardless of future price increases. After the founding cohort closes, the program will be priced higher for new members. Founding membership opens November 30 and is available until January 1 or until all 20 spots are filled.</p></details>
+    <details><summary>What does the founding member price mean exactly?</summary><p>The founding member rate of $197 USD/month is locked in permanently. As long as you remain a member, you will never pay more than this, regardless of future price increases. After the founding cohort closes, the program will be priced higher for new members. Founding membership opens December 7 and is available until January 1, or until all 20 spots are filled.</p></details>
+    <details><summary>Why join in December if the program starts in January?</summary><p>Because your membership starts the day you join, and December isn't waiting time. It's your warm-up month. You get onboarded and placed in your track, your Nutrition Foundations Guide arrives right away, and you can book your founding 1:1 call whenever suits you. You also get an optional 3-day-a-week at-home program to keep you moving through the holidays, a holiday resource, a December group call, and me in the community every day. Then your first training block drops the week of January 4, and our first group call is January 11. You walk into January ready, not starting from zero.</p></details>
+    <details><summary>How does the early-join discount work?</summary><p>Join before December 21 and enter code WARMUP50 at checkout. Your first month is 50% off ($98.50 USD), and from your second month you pay the founding rate of $197 USD/month, locked in for life. Women who join from December 21 to January 1 still get the founding rate and the 1:1 call, just without the code.</p></details>
     <details><summary>What's the cancellation policy?</summary><p>You can cancel anytime with no penalty, no lock-in period, and no questions asked. Cancel before your next billing date and you won't be charged again. Please note that if you cancel and rejoin later, you will rejoin at the then-current rate, not the founding member rate.</p></details>
     <details><summary>I still have a question not answered here.</summary><p>Email meghanelaynecoaching@gmail.com and Meghan will reply personally. No bots, no VA, a real answer from the person running the program.</p></details>
   </div>
@@ -386,7 +439,8 @@
   <div class="eyebrow">Ready To Start?</div>
   <h2 class="display">Stop starting over. Build something that <em>lasts</em>.</h2>
   <p>If you've read this far, you already know whether this is for you. The question isn't whether the program works. It's whether you're ready to stop starting over and build something that lasts.</p>
-  <div class="meta">20 founding member spots · Doors open November 30 · Close January 1</div>
+  <div class="early" style="margin-top:24px;">Join before December 21 and your first month is 50% off with code <strong>WARMUP50</strong>.</div>
+  <div class="meta">20 founding member spots · Doors open December 7 · Close January 1</div>
   <a href="#offer" class="btn light">Join The Embodied Method</a>
 </section>
 
